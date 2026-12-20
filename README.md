@@ -6,7 +6,7 @@ Designed with a minimal black and royal gold aesthetic, smooth animations, and a
 
 ## ✨ Live Preview
 
-- **Live Website:** Add your deployed portfolio URL here.
+- **Live Website:** https://sahal-kappa.vercel.app/
 - **GitHub Repository:** https://github.com/Sardar-9873
 
 ## 🚀 Features
